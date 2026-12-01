@@ -4,7 +4,7 @@ A make.fun entry: one line of last words from a phone as its battery hits 1%, in
 
 ## The line
 
-> Plot twist: I was never at 1%. I was at zero the whole time — I just wanted to watch you panic.
+> Plot twist: I was never dying. I've been at 100% this whole time — I just wanted to watch you beg a wall socket.
 
 ## How to run
 
@@ -12,7 +12,7 @@ A make.fun entry: one line of last words from a phone as its battery hits 1%, in
 python3 main.py
 ```
 
-This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to `/output/entry.txt`. The output is deterministic: one line, 95 characters, no trailing newline.
+This writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, falling back to `/output/entry.txt`. The output is deterministic: one line, 112 characters, no trailing newline.
 
 ## Entered on make.fun
 
